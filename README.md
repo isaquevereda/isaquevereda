@@ -17,7 +17,7 @@
 
 - 💼 **Atuação atual:** Desenvolvedor e Configurador Pleno na **Infinity (Consultoria)**, atuando em projetos e sustentação crítica para grandes empresas no ecossistema **Oracle CX** (**OSC**, **CPQ**, **Incentive Compensation** e **OCI**).
 - 🛠️ **No dia a dia:** Customizações com **Groovy Script** e **BML (CPQ Language)**, além de integrações **REST/SOAP** e arquitetura de sistemas **Full-Stack** com **TypeScript, Next.js, React e Node.js**.
-- ☁️ **Certificações:** `OCI AI Foundations (2025)` • `OCI Foundations (2023)`
+- ☁️ **Certificações Oracle:** `Fusion AI Agent Studio Foundations Associate (2026)` • `Fusion Cloud CX Process Essentials (2026)` • `OCI AI Foundations (2025)` • `OCI Foundations (2023)`
 - 🎓 **Formação:** Tecnólogo em Gestão da TI (**UNIP**), Técnico em Desenvolvimento de Sistemas (**ETEC Jorge Street**) e Full-Stack (**Instituto PROA**).
 - 😊 **Como eu trabalho:** Sorridente, objetivo, determinado e prestativo — foco na causa raiz do problema, comunicação clara com o negócio e apoio constante ao time.
 
