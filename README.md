@@ -1,47 +1,57 @@
+<div align="center">
 
+# Olá, eu sou o Isaque César Vereda 😄
 
+**Desenvolvedor Oracle CX Sales Pleno & Engenheiro Full-Stack**  
+*5+ anos unindo ecossistema corporativo Oracle CX (OSC, CPQ, OCI) e produtos web modernos em TypeScript.*
 
-## Tudo bem? Sou o Isaque César Vereda!😄
-<div>
-  
-<p>Sou técnico em Desenvolvimento de Sistemas pela ETEC Jorge Street e Tecnólogo em Gestão da Tecnologia da Informação. Aperfeiçoei meus conhecimentos técnicos através de trabalhos formais e informais, tanto para fins lucrativos quanto para fins pessoais.</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaquevereda/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp_(11)_93339--0717-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511933390717)
+[![Gmail](https://img.shields.io/badge/devisaquevereda%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devisaquevereda@gmail.com)
 
-<p>Me considero criativo, determinado e fascinado por inovação. Uma das minhas características mais marcantes é o sorriso e a alegria, busco sempre levar essas características comigo por onde eu for.</p>
-<p>Entrei no barco da Tecnologia da Informação em 2019 com o curso técnico de Desenvolvimento de Sistemas. Onde decidi, de vez, seguir nesta área. Não sabia ao certo em qual área queria projetar minha carreira mas, este curso me ajudou bastante a enxergar o mundo profissional de uma forma diferente. Logo após, entrei  na faculdade. Com ela, veio o aprimoramento das competências técnicas e a vivência de trabalho como desenvolvedor. Onde estou sempre buscando aprender coisas novas e aprimorar meus conhecimentos.</p>
-
-<h4>CONTATO:</h4>
-<p><strong>Telefone:</strong> <a href="tel:+5511933390717">+55 11 93339-0717</a></p>
-<p><strong>E-mail:</strong> <a href="mailto:devisaquevereda@gmail.com">devisaquevereda@gmail.com</a></p>
-<br>
 </div>
 
-</div>  
+---
+
+### 🎯 Foco Profissional & Essência
+
+- 💼 **Atuação atual:** Desenvolvedor e Configurador Pleno na **Infinity (Consultoria)**, atuando em projetos e sustentação crítica para grandes empresas no ecossistema **Oracle CX** (**OSC**, **CPQ**, **Incentive Compensation** e **OCI**).
+- 🛠️ **No dia a dia:** Customizações com **Groovy Script** e **BML (CPQ Language)**, além de integrações **REST/SOAP** e arquitetura de sistemas **Full-Stack** com **TypeScript, Next.js, React e Node.js**.
+- ☁️ **Certificações:** `OCI AI Foundations (2025)` • `OCI Foundations (2023)`
+- 🎓 **Formação:** Tecnólogo em Gestão da TI (**UNIP**), Técnico em Desenvolvimento de Sistemas (**ETEC Jorge Street**) e Full-Stack (**Instituto PROA**).
+- 😊 **Como eu trabalho:** Sorridente, objetivo, determinado e prestativo — foco na causa raiz do problema, comunicação clara com o negócio e apoio constante ao time.
+
+> 🔒 **Nota sobre atividade no GitHub:** Minha atuação principal em **Oracle CX** ocorre em ambientes corporativos privados sob acordo de confidencialidade (**NDA**). Os repositórios públicos abaixo refletem meus projetos **Full-Stack** próprios, estudos de arquitetura e sistemas em produção.
+
+---
+
+### 🚀 Projetos em Destaque (Proof of Work)
+
+| Sistema | O que resolve & Arquitetura | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Higicon ERP** | ERP web completo para gestão operacional, comercial, documental, financeira e fiscal de serviços. Inclui agenda inteligente, geração de PDFs/QR Codes, dashboards e testes automatizados. | `Next.js 15` `TypeScript` `Prisma` `PostgreSQL` `Supabase` | [**App em Produção**](https://higicon.vercel.app) • [Código](https://github.com/isaquevereda/higicon-erp) |
+| **Creio Youth Hub** | Plataforma de gestão setorial administrativa e financeira com painel de indicadores em tempo real, gestão de líderes/eventos e exportação de relatórios em PDF e Excel. | `React 19` `TypeScript` `TanStack Start` `Drizzle` `Supabase` | [**App em Produção**](https://creio-youth-hub.vercel.app) • [Código](https://github.com/isaquevereda/creio-youth-hub) |
+| **SOLID User API** | API REST para gestão de usuários estruturada com arquitetura limpa, desacoplamento de camadas e princípios **SOLID**. | `Node.js` `TypeScript` `REST` | [Código](https://github.com/isaquevereda/solid-api-usuario) |
+| **Guia Docker** | Guia prático passo a passo para instalação e configuração de containers Docker no fluxo de desenvolvimento. | `Docker` `DevOps` | [Código](https://github.com/isaquevereda/instalacao-docker) |
+
+---
+
+### ⚡ Stack Principal
+
+- **Oracle CX & Cloud:** `Oracle Sales Cloud (OSC)` • `Oracle CPQ` • `Incentive Compensation` • `OCI` • `BML` • `Groovy Script`
+- **Full-Stack & Web:** `TypeScript` • `JavaScript` • `Next.js` • `React` • `Node.js` • `PHP (Laravel / CodeIgniter)` • `Java (Spring Boot)` • `C#`
+- **Dados, APIs & DevOps:** `REST & SOAP` • `PostgreSQL` • `Supabase` • `Prisma / Drizzle` • `MySQL` • `SQL Server` • `Docker` • `Git`
+
+---
+
+### 📊 Linguagens mais usadas nos repositórios públicos
+
 <div align="center">
   <a href="https://github.com/isaquevereda">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=isaquevereda&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isaquevereda&layout=compact&langs_count=8&theme=dracula"/>
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=isaquevereda&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas por Isaque Vereda" />
+  </a>
+</div>
 
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=isaquevereda&color=0A66C2&style=flat-square" alt="Visualizações do perfil" />
 </div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Isaque-HTML" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Isaque-CSS" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Isaque-Js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Isaque-React" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Isaque-Java" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" />
-  <img align="center" alt="Isaque-Csharp" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-  <img align="center" alt="Isaque-Php" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-
-</div>
-  
-<hr/>
-<div> 
-  <a href = "mailto:devisaquevereda@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/isaquevereda" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-  ![Snake animation](https://github.com/isaquevereda/isaquevereda/blob/output/github-contribution-grid-snake.svg)
-</div>
-  
-<div><img src="https://komarev.com/ghpvc/?username=isaquevereda&color=blue" alt="isaquevereda" /></div>
-  
- 
